@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindCare | AI Learning & Wellness Companion</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Dark mode toggle -->
+<div class="dark-mode-container">
+  <input type="checkbox" id="darkToggle">
+  <label for="darkToggle" class="dark-btn"><i class="fa-solid fa-moon"></i></label>
+</div>
+
+<header>
+  <h1><i class="fa-solid fa-brain"></i> MindCare</h1>
+  <nav>
+    <ul>
+      <li class="nav-item active" data-section="dashboard">Dashboard</li>
+      <li class="nav-item" data-section="wellness">Wellness</li>
+      <li class="nav-item" data-section="learning">Learning</li>
+      <li class="nav-item" data-section="community">Community</li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Navigation Display -->
+<div class="section-display">
+  <h2 class="current-section">Dashboard</h2>
+  <p class="section-description">Your complete overview of learning progress and wellness metrics</p>
+</div>
+
+<section class="hero">
+  <h2>Study Smarter. Stay Healthier.</h2>
+  <p>Your AI-powered companion for learning & wellness.</p>
+  <button class="cta-button">🚀 Get Started</button>
+</section>
+
+<!-- Main Content Container -->
+<main class="container" id="main-content">
+
+  <!-- Dashboard Section (Default) -->
+  <div class="content-section active" id="dashboard">
+    <div class="card">
+      <h3><i class="fa-solid fa-heart-pulse"></i> Mood & Health Tracking</h3>
+      <p>Mood: 😊 Happy<br>Sleep: 7 hrs<br>Hydration: 6 glasses</p>
+      <div class="progress-bar"><div class="progress" data-progress="65"></div></div>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-book-open"></i> Personalized Learning</h3>
+      <p>Today's Suggestion: <b>30 min revision</b> of Data Structures</p>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-robot"></i> AI Study Buddy</h3>
+      <div class="chat-box">
+        <div class="chat-msg bot">Hi! Need help with Algorithms?</div>
+        <div class="chat-msg user">Yes, explain Sorting.</div>
+        <div class="chat-msg bot">Sorting is arranging elements in order...</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-bell"></i> Focus & Break Reminders</h3>
+      <p class="reminder-text">🔔 Time for a 5-min stretch break!</p>
+      <p>💧 Drink some water.</p>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-trophy"></i> Gamified Progress</h3>
+      <span class="badge">Stress-Free Learner</span>
+      <span class="badge">Hydrated Hero</span>
+      <div class="progress-bar"><div class="progress" data-progress="80"></div></div>
+      <p class="xp-display">Level: 3 | XP: 1200</p>
+    </div>
+
+    <div class="card schedule">
+      <h3><i class="fa-solid fa-calendar-day"></i> Daily Wellness & Study Plan</h3>
+      <ul class="schedule-list">
+        <li class="schedule-item">08:00 - 09:00 → Coding Practice</li>
+        <li class="schedule-item">09:00 - 09:10 → Meditation</li>
+        <li class="schedule-item">09:15 - 09:45 → Revision</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-users"></i> Community Support</h3>
+      <ul class="leaderboard">
+        <li class="leaderboard-item">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Aditi"> 
+          Aditi - 1200 XP
+        </li>
+        <li class="leaderboard-item">
+          <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Raj"> 
+          Raj - 1100 XP
+        </li>
+        <li class="leaderboard-item">
+          <img src="https://randomuser.me/api/portraits/women/46.jpg" alt="Sara"> 
+          Sara - 950 XP
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Wellness Section -->
+  <div class="content-section" id="wellness">
+    <div class="card">
+      <h3><i class="fa-solid fa-heartbeat"></i> Wellness Dashboard</h3>
+      <p>Daily Wellness Score: <b>85/100</b></p>
+      <div class="wellness-metrics">
+        <div class="metric">
+          <span>Sleep Quality</span>
+          <div class="progress-bar"><div class="progress" data-progress="75"></div></div>
+        </div>
+        <div class="metric">
+          <span>Hydration</span>
+          <div class="progress-bar"><div class="progress" data-progress="65"></div></div>
+        </div>
+        <div class="metric">
+          <span>Activity Level</span>
+          <div class="progress-bar"><div class="progress" data-progress="80"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-brain"></i> Mental Wellness</h3>
+      <p>Current Mood: 😊 Happy</p>
+      <p>Stress Level: Low</p>
+      <button class="wellness-btn">Start Meditation</button>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-apple-whole"></i> Nutrition Tracking</h3>
+      <p>Meals Today: 2/3</p>
+      <p>Water Intake: 6/8 glasses</p>
+      <button class="wellness-btn">Log Meal</button>
+    </div>
+  </div>
+
+  <!-- Learning Section -->
+  <div class="content-section" id="learning">
+    <div class="card">
+      <h3><i class="fa-solid fa-graduation-cap"></i> Learning Progress</h3>
+      <p>Current Streak: 🔥 7 days</p>
+      <p>Total Study Time: 12 hours</p>
+      <div class="progress-bar"><div class="progress" data-progress="60"></div></div>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-book"></i> Today's Learning Plan</h3>
+      <ul class="learning-list">
+        <li>✅ Complete Data Structures module</li>
+        <li>🔄 Practice coding problems (30 min)</li>
+        <li>⏳ Review algorithms concepts</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-robot"></i> AI Tutor</h3>
+      <div class="chat-box">
+        <div class="chat-msg bot">Ready to learn something new today?</div>
+        <div class="chat-msg user">Help me with JavaScript promises</div>
+        <div class="chat-msg bot">Promises handle asynchronous operations...</div>
+      </div>
+      <input type="text" class="chat-input" placeholder="Ask a learning question...">
+    </div>
+  </div>
+
+  <!-- Community Section -->
+  <div class="content-section" id="community">
+    <div class="card">
+      <h3><i class="fa-solid fa-ranking-star"></i> Leaderboard</h3>
+      <ul class="leaderboard">
+        <li class="leaderboard-item">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Aditi"> 
+          <div>
+            <strong>Aditi</strong>
+            <span>1200 XP</span>
+          </div>
+        </li>
+        <li class="leaderboard-item">
+          <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Raj"> 
+          <div>
+            <strong>Raj</strong>
+            <span>1100 XP</span>
+          </div>
+        </li>
+        <li class="leaderboard-item">
+          <img src="https://randomuser.me/api/portraits/women/46.jpg" alt="Sara"> 
+          <div>
+            <strong>Sara</strong>
+            <span>950 XP</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-comments"></i> Study Groups</h3>
+      <div class="study-groups">
+        <div class="group">
+          <h4>Algorithm Masters</h4>
+          <p>12 members • Active now</p>
+          <button class="group-btn">Join Group</button>
+        </div>
+        <div class="group">
+          <h4>Web Development</h4>
+          <p>8 members • 2 online</p>
+          <button class="group-btn">Join Group</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><i class="fa-solid fa-trophy"></i> Your Achievements</h3>
+      <div class="achievements">
+        <span class="badge">Early Bird</span>
+        <span class="badge">Consistent Learner</span>
+        <span class="badge">Helpful Mentor</span>
+        <span class="badge">Wellness Champion</span>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2025 MindCare | Designed for smarter learning & wellness</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
